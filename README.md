@@ -30,7 +30,7 @@
 
 **Frameworks & Libraries**
 <br/>
-<img src="https://skillicons.dev/icons?i=gin,grpc,protobuf" />
+<img src="https://skillicons.dev/icons?i=grpc,spring" />
 
 **Databases & Middleware**
 <br/>
