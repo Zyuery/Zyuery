@@ -30,7 +30,8 @@
 
 **Frameworks & Libraries**
 <br/>
-<img src="https://skillicons.dev/icons?i=grpc,spring" />
+<img src="https://skillicons.dev/icons?i=spring" />
+<img src="https://img.shields.io/badge/gRPC-000000?style=for-the-badge&logo=grpc&logoColor=white" />
 
 **Databases & Middleware**
 <br/>
