@@ -23,7 +23,19 @@
 
 <!-- 技能图标 -->
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,spring,mysql,redis,git,docker,linux,idea,vscode" />
+
+**Languages & Frameworks**
+<br/>
+<img src="https://skillicons.dev/icons?i=go,javascript,react,vue,nodejs" />
+
+**Infrastructure & DevOps**
+<br/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,linux,git" />
+
+**Databases & Middleware**
+<br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgresql,redis,kafka" />
+
 </div>
 
 ---
