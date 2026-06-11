@@ -24,17 +24,25 @@
 <!-- 技能图标 -->
 <div align="center">
 
-**Languages & Frameworks**
+**Languages**
 <br/>
-<img src="https://skillicons.dev/icons?i=go,javascript,react,vue,nodejs" />
+<img src="https://skillicons.dev/icons?i=go,java" />
 
-**Infrastructure & DevOps**
+**Frameworks & Libraries**
 <br/>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,linux,git" />
+<img src="https://skillicons.dev/icons?i=gin,grpc,protobuf" />
 
 **Databases & Middleware**
 <br/>
-<img src="https://skillicons.dev/icons?i=mysql,postgresql,redis,kafka" />
+<img src="https://skillicons.dev/icons?i=mysql,redis,rabbitmq" />
+
+**DevOps & Tools**
+<br/>
+<img src="https://skillicons.dev/icons?i=docker,jenkins,git,linux" />
+
+**Monitoring**
+<br/>
+<img src="https://skillicons.dev/icons?i=prometheus,grafana" />
 
 </div>
 
