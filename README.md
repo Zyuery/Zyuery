@@ -2,7 +2,7 @@
 
 <img src="icons/code.svg" width="18" height="18" align="absmiddle" alt="">&nbsp; 写 Go，做服务端
 
-<img src="icons/school.svg" width="18" height="18" align="absmiddle" alt="">&nbsp; 中南民族大学计算机专业，2027 届
+<img src="icons/school.svg" width="18" height="18" align="absmiddle" alt="">&nbsp; 中南民族大学 CS，2027 届
 
 <img src="icons/blog.svg" width="18" height="18" align="absmiddle" alt="">&nbsp; 博客在 [zyuer.cn](https://zyuer.cn)
 
